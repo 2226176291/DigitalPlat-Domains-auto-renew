@@ -2,19 +2,19 @@
   "domains": {
     "gxabc.dpdns.org": {
       "expiry_date": "2028-01-03",
-      "days_remaining": 420,
+      "days_remaining": 413,
       "renew_before_days": 120,
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-11-09T12:49:07+00:00"
+      "checked_at": "2026-11-16T12:41:53+00:00"
     },
     "gxlb.dpdns.org": {
       "expiry_date": "2027-10-19",
-      "days_remaining": 344,
+      "days_remaining": 337,
       "renew_before_days": 120,
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-11-09T12:49:07+00:00"
+      "checked_at": "2026-11-16T12:41:53+00:00"
     }
   }
 }
